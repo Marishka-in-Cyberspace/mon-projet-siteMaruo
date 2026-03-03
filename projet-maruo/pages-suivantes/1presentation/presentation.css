@@ -1,0 +1,219 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: stretch; /* footer prend toute la largeur */
+    background-image: url(../../images/fond.png);
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+}
+
+/* --- Header --- */
+.banniere {
+    background-image: url(../../images/banner.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 35px;
+}
+
+h1 {
+    color: rgb(252, 252, 252);
+    -webkit-text-stroke: 1px rgb(88, 0, 0);
+    text-shadow: 2px 4px 10px rgb(88, 0, 0);
+    font-size: 6em;
+    margin: 50px 0 10px 0;
+    text-align: center;
+}
+
+/* --- Texte --- */
+.text h2 {
+    font-size: 1.9em;
+    margin: 10px 0;
+    text-align: center;
+    -webkit-text-stroke: 1px rgb(88, 0, 0);
+}
+
+.text h3 {
+    font-size: 1.4em;
+    margin-top: 1px;
+    text-align: center;
+    -webkit-text-stroke: 1px rgb(88, 0, 0);
+}
+
+/* --- Image --- */
+.maruo {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.maruo img {
+    width: 450px;
+    height: auto;
+}
+
+/* --- Menu --- */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li {
+    transition: transform 0.2s ease;
+}
+
+nav ul li:hover {
+    transform: scale(1.1); /* grossit sans déplacer le menu */
+}
+
+a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 1.2em;
+}
+
+a:hover {
+    color: rgb(255, 88, 88);
+}
+
+/* --- Footer --- */
+footer {
+    margin-top: auto;         
+    width: 100%;
+    background-color: black;
+    border-top: 1px solid rgb(88,0,0);
+    padding: 15px 0;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+footer a {
+    text-decoration: none;
+    color: rgb(232, 232, 232);
+}
+
+footer a:hover {
+    color: rgb(255, 88, 88);
+}
+
+/* --- Media queries responsive --- */
+@media screen and (max-width: 768px) {
+    h1 { font-size: 3.7em; }
+    h2 { font-size: 1.2em; }
+    h3 { font-size: 0.8em; }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    footer {
+        padding: 10px 0;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .footer-left,
+    .footer-center,
+    .footer-right {
+        gap: 3px;
+    }
+    body{
+        background-color: rgb(255, 226, 176);
+        background-image: none;
+    }
+}
+/* --- Présentation du personnage --- */
+.pre-text {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.pre-text h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+    -webkit-text-stroke: 1px rgb(88,0,0);
+}
+
+.pre-text p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: rgb(0, 0, 0);
+}
+
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.photos img {
+    width: 250px;
+    height: auto;
+    border: 2px solid rgb(88,0,0);
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+
+.photos img:hover {
+    transform: scale(1.2);
+}
+
+.presentation-link {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.erogo {
+   padding: 12px 22px;
+    text-decoration: none;
+    border: 1px solid black;
+    color: black;
+    border-radius: 6px;
+    transition: 0.25s ease;
+    text-align: center;
+}
+
+ div .erogo:hover {
+    background-color: rgb(120,0,0);
+    color: white;
+}
