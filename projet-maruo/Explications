@@ -1,0 +1,9 @@
+LIRE AVANT D'OUVRIR 
+
+Bonjour,
+Ici je vous présente mon projet de site en HTML/CSS que j'ai rélisé pour mon cours. 
+Mon but était de présenter un artiste que j'apprécie particulièrement qui est Suéhiro Maruo.
+Pour ce projet j'ai donc utilisé du HTML et du CSS
+Chaque page présente un aspect de l'artiste, et en page de garde on retrouve tous les liens menant vers ce chaque aspect. 
+Les pages sont responsive, et peuvent êgalement être lues sur un petit écran type smartphone. 
+Chaque page comporte un fichier CSS lui correspondant. 
